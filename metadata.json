@@ -1,0 +1,6 @@
+{
+  "name": "MedVault ID",
+  "description": "Verified Digital Health ID, Smart Prescription, Transparent Hospital Billing, and Consent-Based Health Verification Platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
